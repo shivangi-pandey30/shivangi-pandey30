@@ -1,6 +1,6 @@
 ### 💫 About Me
 
-* 👋 Hi, I'm Shivangi Pandey, a Java Developer with 4 years of experience.
+- 👋 Hi, I'm Shivangi Pandey, a Java Developer with 4 years of experience.
 - 👀 I'm interested in  working on backend services with Spring Boot and microservices
 - 🌱 I'm currently learning cloud (AWS) and distributed systems.
 - 💞️ I'm looking to collaborate on backend and API projects.
