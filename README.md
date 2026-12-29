@@ -2,11 +2,10 @@
 Java developer | Senior Engineer at Nagarro | 4+ years building backend systems
 
 - 🔭 Currently working on backend services with Spring Boot and microservices
-- 🌱 Learning cloud (Azure) and distributed systems
+- 🌱 Learning cloud (AWS) and distributed systems
 - 🤝 Open to collaborating on backend and API projects
 - 📫 shivangipandey556@gmail.com · https://www.linkedin.com/in/shivangipandey-engineer/
 
-### 🛠 Tech Stack
 ### 🛠 Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -28,4 +27,4 @@ Java developer | Senior Engineer at Nagarro | 4+ years building backend systems
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
 ### 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=shivangi-pandey30&show_icons=true&theme=tokyonight)
