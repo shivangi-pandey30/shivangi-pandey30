@@ -1,11 +1,15 @@
-### Hi, I'm Shivangi Pandey 👋
-Java developer | Senior Engineer at Nagarro | 4+ years building backend systems
+### 💫 About Me
 
-- 🔭 Currently working on backend services with Spring Boot and microservices
-- 🌱 Learning cloud (AWS) and distributed systems
-- 🤝 Open to collaborating on backend and API projects
-- 📫 shivangipandey556@gmail.com · https://www.linkedin.com/in/shivangipandey-engineer/
+* 👋 Hi, I'm Shivangi Pandey, a Java Developer with 4 years of experience.
+- 👀 I'm interested in  working on backend services with Spring Boot and microservices
+- 🌱 I'm currently learning cloud (AWS) and distributed systems.
+- 💞️ I'm looking to collaborate on backend and API projects.
+- 📫 How to reach me through email shivangipandey556@gmail.com
 
+### 🌐 Socials:
+
+- LinkedIn:  https://www.linkedin.com/in/shivangipandey-engineer/
+  
 ### 🛠 Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
